@@ -1,0 +1,17 @@
+# Blender backups
+*.blend1
+*.blend2
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+
+# OS junk
+Thumbs.db
+.DS_Store
+desktop.ini
+
+# Editor / temp
+*.swp
+*~
